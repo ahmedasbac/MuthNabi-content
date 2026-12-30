@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 9,
+  "version": 10,
   "chapters": [
     {
       "id": "ch01",
@@ -157,7 +157,7 @@
           "source": "സീറത്തു ഇബ്നി ഹിശാം, «ذكر المرأة المتعرضة لنكاح عبد الله»"
         }
       ],
-      "fileHash": "931cba019f38061a8a9325e91143e126c4fb7180e58358c172399044b1f51e90",
+      "fileHash": "f71aa5b100ec56b313510c9fb542362a1a07578c7a59ca9c6761001673a3e6dc",
       "imageHash": "f66c99e96252fc636db82eaf48d9daafc7eac9d73e0b917865455e2f579d0a79"
     }
   ]
