@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 17,
+  "version": 18,
   "chapters": [
     {
       "id": "ch01",
@@ -239,7 +239,7 @@
           "source": "സീറത്തു ഇബ്നി ഹിശാം, «والله ما للشيطان عليه من سبيل وإن لبني لشأنا»"
         }
       ],
-      "fileHash": "183b91c7fffdbf2e90d375073924afe676290af88bdbe2249ac493b3af3d5744",
+      "fileHash": "ada74f9a0f0a042739ad3676b95d2853b77dc2de1c640bfbd20d4b247651f224",
       "imageHash": "c5ed69a53b83686634332e51e9637f9a2e5ef9ea0e01555c164dc45628e09a07"
     }
   ]
