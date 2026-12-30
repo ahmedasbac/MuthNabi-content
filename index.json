@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 10,
+  "version": 11,
   "chapters": [
     {
       "id": "ch01",
@@ -136,7 +136,7 @@
     {
       "id": "ch06",
       "label": "അധ്യായം ആറ്",
-      "title": "ഏകദൈവത്തിന്റെ ഓർമ്മയും പ്രതീക്ഷയും",
+      "title": "ഹനീഫുകളും അബ്ദുല്ലയുടെ വിവാഹവും",
       "file": "ch06.md",
       "image": "ch06.webp",
       "references": [
