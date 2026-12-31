@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 27,
+  "version": 28,
   "chapters": [
     {
       "id": "r01",
@@ -51,7 +51,39 @@
         }
       ],
       "fileHash": "8bc0e9ce5bbe97eb1a16dd224440edd0e18ab4eaddf3dc88a74b19a1d268a387",
-      "imageHash": "4945c606303f8695b74288f9a440b8706daa62cba1e3e29f0c9b92f9112ff070"
+      "imageHash": "4945c606303f8695b74288f9a440b8706daa62cba1e3e29f0c9b92f9112ff070",
+      "events": [
+        {
+          "title": "ഹാജറ ബീവി (റ) യും കുഞ്ഞും മക്കയിലെത്തിയത്",
+          "para": "p1",
+          "words": "ഹാജറ ഇബ്റാഹീം നബി ഇബ്രാഹിം ഇസ്മാഈൽ ഇസ്മായിൽ hajara hajar ibrahim ismail"
+        },
+        {
+          "title": "സ്വഫായും മർവയും",
+          "para": "p2",
+          "words": "സഫ സഅ്‌യ് സഅയ് ഹാജറ safa marwa"
+        },
+        {
+          "title": "സംസം ഉണ്ടായത്",
+          "para": "p2",
+          "words": "ജിബ്‌രീൽ ഹാജറ zamzam samsam"
+        },
+        {
+          "title": "ജുർഹും ഗോത്രം മക്കയിലെത്തിയത്",
+          "para": "p3",
+          "words": "jurhum"
+        },
+        {
+          "title": "കഅ്ബ പണിതത്",
+          "para": "p4",
+          "words": "കഅ്ബയുടെ നിർമാണം ഇബ്റാഹീം ഇസ്മാഈൽ kaaba kaba ka'ba"
+        },
+        {
+          "title": "ഇബ്റാഹീം നബി (അ) യുടെ ദുആ",
+          "para": "p4",
+          "words": "പ്രാർത്ഥന ഇബ്രാഹിം ibrahim"
+        }
+      ]
     },
     {
       "id": "r02",
@@ -118,7 +150,39 @@
         }
       ],
       "fileHash": "0a8e51167b1dd7e7db8beca734ba1ba5c339332e31a51b4851d83b4b4b7ffd56",
-      "imageHash": "4e5d7f1893ef6578742c868c5fdc7d29a79f04878228e33cc4ed6999e7aebcbf"
+      "imageHash": "4e5d7f1893ef6578742c868c5fdc7d29a79f04878228e33cc4ed6999e7aebcbf",
+      "events": [
+        {
+          "title": "വിഗ്രഹാരാധന മക്കയിലെത്തിയത്",
+          "para": "p1",
+          "words": "ഹുബൽ അംറുബ്നു ലുഹയ്യ് ബിംബം hubal"
+        },
+        {
+          "title": "ഖുറൈശികളെ ഖുസയ്യ് ഒരുമിപ്പിച്ചത്",
+          "para": "p2",
+          "words": "ഖുറൈഷി qusay quraish"
+        },
+        {
+          "title": "ഹാശിം മക്കക്കാരെ ഊട്ടിയത്",
+          "para": "p2",
+          "words": "ഹാഷിം പട്ടിണി hashim"
+        },
+        {
+          "title": "ശൈബയുടെ ജനനം",
+          "para": "p3",
+          "words": "അബ്ദുൽ മുത്വലിബ് സൽമ ഹാശിമിന്റെ വിയോഗം മരണം shaiba"
+        },
+        {
+          "title": "അബ്ദുൽ മുത്വലിബ് എന്ന പേരു വന്നത്",
+          "para": "p4",
+          "words": "ശൈബ abdul muthalib muttalib"
+        },
+        {
+          "title": "സംസം മൂടിപ്പോയത്",
+          "para": "p5",
+          "words": "ജുർഹും zamzam"
+        }
+      ]
     },
     {
       "id": "r03",
@@ -181,7 +245,34 @@
         }
       ],
       "fileHash": "61e2c5f8c6c50c40cc3c0fd080e7012cd780f4b79a0a6e0a80cdca7b75ede641",
-      "imageHash": "11c8d2cfcc7925d2a8939b0ed0fa3c64945b345b294f3a68fbaa53558219ba82"
+      "imageHash": "11c8d2cfcc7925d2a8939b0ed0fa3c64945b345b294f3a68fbaa53558219ba82",
+      "events": [
+        {
+          "title": "അബ്ദുൽ മുത്വലിബിന്റെ സ്വപ്നം",
+          "para": "p1",
+          "words": "സംസം abdul muthalib"
+        },
+        {
+          "title": "സംസം വീണ്ടും കുഴിച്ചത്",
+          "para": "p3",
+          "words": "കിണർ അബ്ദുൽ മുത്വലിബ് ഹാരിസ് zamzam"
+        },
+        {
+          "title": "സംസമിനെച്ചൊല്ലിയുള്ള തർക്കം",
+          "para": "p4",
+          "words": "സംസം ഖുറൈശി zamzam"
+        },
+        {
+          "title": "മരുഭൂമിയിൽ വെള്ളം പൊട്ടിയൊഴുകിയത്",
+          "para": "p6",
+          "words": "ഒട്ടകത്തിന്റെ കുളമ്പ് അബ്ദുൽ മുത്വലിബ്"
+        },
+        {
+          "title": "അബ്ദുൽ മുത്വലിബിന്റെ നേർച്ച",
+          "para": "p8",
+          "words": "പത്ത് ആൺമക്കൾ abdul muthalib"
+        }
+      ]
     },
     {
       "id": "r04",
@@ -260,7 +351,24 @@
         }
       ],
       "fileHash": "a7188a6f803fe0638f66ab00465e49a4f34d81883fcc44f2f060b06ab024b621",
-      "imageHash": "44c1583984b7e9d37b800660841fbddcfbf48b2d076b15959c423b9de946c692"
+      "imageHash": "44c1583984b7e9d37b800660841fbddcfbf48b2d076b15959c423b9de946c692",
+      "events": [
+        {
+          "title": "അബ്ദുല്ലയ്ക്കു നറുക്കു വീണത്",
+          "para": "p3",
+          "words": "അബ്ദുല്ല നേർച്ച അറുക്കൽ abdullah"
+        },
+        {
+          "title": "നൂറ് ഒട്ടകങ്ങളെ പകരം കൊടുത്തത്",
+          "para": "p6",
+          "words": "നൂറു ഒട്ടകം അബ്ദുല്ല നറുക്ക് 100"
+        },
+        {
+          "title": "അബ്ദുല്ലയുടെയും ആമിനയുടെയും വിവാഹം",
+          "para": "p8",
+          "words": "കല്യാണം നിക്കാഹ് ആമിന ബീവി abdullah amina"
+        }
+      ]
     },
     {
       "id": "r05",
@@ -323,7 +431,29 @@
         }
       ],
       "fileHash": "64f3abb0a4a495f46aab967e4fb3910c7e469fdd78aeb5469d71920cd0f308f3",
-      "imageHash": "8535728d92162e4a0898611d2ac69970a0b3cf442f3a4ad070d8b92342924271"
+      "imageHash": "8535728d92162e4a0898611d2ac69970a0b3cf442f3a4ad070d8b92342924271",
+      "events": [
+        {
+          "title": "ആനപ്പടയുടെ സംഭവം",
+          "para": "p1",
+          "words": "ആനക്കലഹം അബ്രഹ അബ്റഹത്ത് കഅ്ബ സൂറത്തുൽ ഫീൽ abraha elephant"
+        },
+        {
+          "title": "അബ്രഹയും അബ്ദുൽ മുത്വലിബും",
+          "para": "p4",
+          "words": "ഇരുനൂറ് ഒട്ടകം കൂടിക്കാഴ്ച abraha"
+        },
+        {
+          "title": "അബാബീൽ പക്ഷികൾ",
+          "para": "p7",
+          "words": "കല്ല് പക്ഷി ആനപ്പട ababeel"
+        },
+        {
+          "title": "ആനവർഷം",
+          "para": "p8",
+          "words": "സൂറത്തുൽ ഫീൽ ആമുൽ ഫീൽ"
+        }
+      ]
     },
     {
       "id": "r06",
@@ -406,7 +536,44 @@
         }
       ],
       "fileHash": "74e8fbc21f6382c07790d4c1391da8fa96b7439a87ac5a2e992b484bbd8d974d",
-      "imageHash": "b3d358fce34aeb6ed3b60739ec50a0ed38fad51c94367f25708bd24c20fcba75"
+      "imageHash": "b3d358fce34aeb6ed3b60739ec50a0ed38fad51c94367f25708bd24c20fcba75",
+      "events": [
+        {
+          "title": "അബ്ദുല്ലയുടെ വിയോഗം",
+          "para": "p2",
+          "words": "മരണം വഫാത്ത് ഉപ്പ പിതാവ് abdullah"
+        },
+        {
+          "title": "ആമിനയ്ക്കു കിട്ടിയ അറിയിപ്പ്",
+          "para": "p4",
+          "words": "സ്വപ്നം ഗർഭം ആമിന ബീവി amina"
+        },
+        {
+          "title": "മുത്ത്നബി ﷺ യുടെ ജനനം",
+          "para": "p5",
+          "words": "ജന്മദിനം പിറവി റബീഉൽ അവ്വൽ പന്ത്രണ്ട് മീലാദ് മൗലിദ് നബിദിനം janmam meelad birth"
+        },
+        {
+          "title": "ജനനസമയത്തെ പ്രകാശം",
+          "para": "p5",
+          "words": "നൂർ വെളിച്ചം കൊട്ടാരങ്ങൾ"
+        },
+        {
+          "title": "മുഹമ്മദ് ﷺ എന്ന പേര്",
+          "para": "p6",
+          "words": "പേരിട്ടത് നാമകരണം muhammad"
+        },
+        {
+          "title": "ഏഴാം ദിവസത്തെ വിരുന്ന്",
+          "para": "p10",
+          "words": "അഖീഖ പേരിട്ടത് aqiqah"
+        },
+        {
+          "title": "തിങ്കളാഴ്ച നോമ്പ്",
+          "para": "p8",
+          "words": "വ്രതം"
+        }
+      ]
     },
     {
       "id": "r07",
@@ -485,7 +652,34 @@
         }
       ],
       "fileHash": "14627712b76c8c56cf0c68510a053401a43c35017935534a1733280cd29d8a84",
-      "imageHash": "c5ed69a53b83686634332e51e9637f9a2e5ef9ea0e01555c164dc45628e09a07"
+      "imageHash": "c5ed69a53b83686634332e51e9637f9a2e5ef9ea0e01555c164dc45628e09a07",
+      "events": [
+        {
+          "title": "സുവൈബ മുലയൂട്ടിയത്",
+          "para": "p3",
+          "words": "thuwaiba"
+        },
+        {
+          "title": "ഹലീമ (റ) കുഞ്ഞിനെ ഏറ്റെടുത്തത്",
+          "para": "p4",
+          "words": "ഹലീമ ബീവി മുലകുടി ബനൂ സഅ്ദ് halima haleema"
+        },
+        {
+          "title": "ഹലീമ (റ) യുടെ വീട്ടിലെ ബറകത്ത്",
+          "para": "p5",
+          "words": "ഹലീമ ബീവി ബർകത്ത് അനുഗ്രഹം halima haleema"
+        },
+        {
+          "title": "നെഞ്ചു തുറന്ന സംഭവം",
+          "para": "p8",
+          "words": "ശഖ്ഖുസ്സ്വദ്ർ നെഞ്ച് പിളർന്നത് ഹൃദയം ജിബ്‌രീൽ മീകാഈൽ shaqqu sadr"
+        },
+        {
+          "title": "ആമിനയുടെ അടുത്തേക്കു മടങ്ങിയത്",
+          "para": "p9",
+          "words": "ഉമ്മ ഹലീമ amina"
+        }
+      ]
     }
   ]
 }
